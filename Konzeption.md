@@ -1,6 +1,6 @@
 # Ziel
 
-Wir wollen einen Multi-Room-Text-Chat als Web-App implementieren. 
+Wir wollen einen Multi-Room-Text-Chat auf Basis von WebRTC implementieren. 
 - Mehrere Personen (auch mehr als zwei) können per Web-Chat miteinander schreiben.
 - Die teilnehmenden Personen finden über einen virtuellen Raum zusammen.
 - Vermutlich benötigen wir eine Datenbank, um die geöffneten Räume zu speichern.
