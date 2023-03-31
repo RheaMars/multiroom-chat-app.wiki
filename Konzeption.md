@@ -4,7 +4,6 @@ Wir wollen einen Multi-Room-Text-Chat als Web-App implementieren.
 - Mehrere Personen (auch mehr als zwei) können per Web-Chat miteinander schreiben.
 - Die teilnehmenden Personen finden über einen virtuellen Raum zusammen.
 - Vermutlich benötigen wir eine Datenbank, um die geöffneten Räume zu speichern.
-- 
 
 Einschränkungen in Version 1:
 - Wenn der letzte Teilnehmer den Chat verlassen hat, sind auch geschriebene Texte verloren - wir speichern diese nicht in der DB.
